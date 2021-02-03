@@ -1,4 +1,3 @@
-# Instalación
 ## Requisitos
 * Tener PHP 7.3.26 o superior (Puedes usar [XAMPP](https://www.apachefriends.org/download.html) que ya trae Apache con PHP)
 * Tener [NodeJS](https://nodejs.org/en/) para las dependencias NPM
